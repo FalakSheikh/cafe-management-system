@@ -1,0 +1,9 @@
+C:\Users\dell\OneDrive\Desktop\CafeSystemFinal\CafeSystemFinal\bin\Debug\CafeSystemFinal.exe.config
+C:\Users\dell\OneDrive\Desktop\CafeSystemFinal\CafeSystemFinal\bin\Debug\CafeSystemFinal.exe
+C:\Users\dell\OneDrive\Desktop\CafeSystemFinal\CafeSystemFinal\bin\Debug\CafeSystemFinal.pdb
+C:\Users\dell\OneDrive\Desktop\CafeSystemFinal\CafeSystemFinal\obj\Debug\CafeSystemFinal.csproj.AssemblyReference.cache
+C:\Users\dell\OneDrive\Desktop\CafeSystemFinal\CafeSystemFinal\obj\Debug\CafeSystemFinal.Properties.Resources.resources
+C:\Users\dell\OneDrive\Desktop\CafeSystemFinal\CafeSystemFinal\obj\Debug\CafeSystemFinal.csproj.GenerateResource.cache
+C:\Users\dell\OneDrive\Desktop\CafeSystemFinal\CafeSystemFinal\obj\Debug\CafeSystemFinal.csproj.CoreCompileInputs.cache
+C:\Users\dell\OneDrive\Desktop\CafeSystemFinal\CafeSystemFinal\obj\Debug\CafeSystemFinal.exe
+C:\Users\dell\OneDrive\Desktop\CafeSystemFinal\CafeSystemFinal\obj\Debug\CafeSystemFinal.pdb
